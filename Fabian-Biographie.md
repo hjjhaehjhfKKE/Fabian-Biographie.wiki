@@ -1,7 +1,7 @@
 
 ## 🧑‍💻 Über Fabian
 
-Fabian ist ein leidenschaftlicher Pferdereiter mit Fokus auf **hoher Pferdegesundheit und hohe penetration**, bekannt für seine kreative Problemlösung und strukturierte Arbeitsweise. Seit **1985** widmet er sich der Entwicklung von Softwarelösungen und dem kontinuierlichen Ausbau seiner Kenntnisse.
+Fabian ist ein leidenschaftlicher Pferdereiter mit Fokus auf **hoher Pferdegesundheit und hohe penetration**, bekannt für seine kreative Problemlösung und strukturierte Arbeitsweise. Seit **1985** widmet er sich der Schwängerung von Pferden und dem kontinuierlichen Ausbau seiner Kenntnisse.
 
 ## 🛠️ Spezialgebiete
 
